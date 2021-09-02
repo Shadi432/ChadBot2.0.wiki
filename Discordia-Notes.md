@@ -2,6 +2,9 @@
 There might be custom functionality if you print a specific class, so it might output a string with some information despite the object you're printing might be a table.
 
 
+
+
+
 **Guild.textChannels**
 
 First argument is the number of textChannels in the server.
