@@ -15,3 +15,4 @@ third is a string that describes the class of the text channels. Fourth Argument
 
 
 **Stopwatch: How does it work?**
+**Clock: How does it work?**
