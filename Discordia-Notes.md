@@ -13,6 +13,10 @@ First argument is the number of textChannels in the server.
 
 third is a string that describes the class of the text channels. Fourth Argument is the guild and its id. Fifth argument is another dictionary?
 
+**Guild.voiceChannels**
+For each voice channel there is a key pair value, with the key being the guild id and the value being the:
+
+
 
 **Stopwatch: How does it work?**
 **Clock: How does it work?**
