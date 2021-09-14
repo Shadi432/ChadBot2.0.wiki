@@ -14,7 +14,7 @@ First argument is the number of textChannels in the server.
 third is a string that describes the class of the text channels. Fourth Argument is the guild and its id. Fifth argument is another dictionary?
 
 **Guild.voiceChannels**
-For each voice channel there is a key pair value, with the key being the guild id as a string and the value being a table. The contents of the table are: 1)A table that when printed evaluates to guild: then the id. 2) Voice channel id as a string
+For each voice channel there is a key pair value, with the key being the guild id as a string and the value being a table. The contents of the table are: 1)The voice channel id as a string. 2) A table full of details about the guilds' voice channels.
 
 
 
